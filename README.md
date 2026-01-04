@@ -2,7 +2,6 @@
 
 A small Perl script that computes the **SHA-1 hash** of user input.
 
----
 
 ## How to use
 
